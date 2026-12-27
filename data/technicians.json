@@ -1,0 +1,20 @@
+﻿[
+  {
+    "technician_id": "T001",
+    "name": "Rajesh Kumar",
+    "skills": ["Washing Machine", "Refrigerator"],
+    "working_hours": "09:00-17:00"
+  },
+  {
+    "technician_id": "T002",
+    "name": "Amit Verma",
+    "skills": ["Air Conditioner", "Refrigerator"],
+    "working_hours": "09:00-17:00"
+  },
+  {
+    "technician_id": "T003",
+    "name": "Suresh Patel",
+    "skills": ["Microwave", "Television", "Washing Machine"],
+    "working_hours": "09:00-17:00"
+  }
+]

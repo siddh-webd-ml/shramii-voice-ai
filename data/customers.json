@@ -1,0 +1,92 @@
+﻿[
+  {
+    "customer_id": "C001",
+    "name": "Aarav Sharma",
+    "phone": "+919800000001",
+    "appliance": "Washing Machine",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "09:00-11:00"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Priya Verma",
+    "phone": "+919800000002",
+    "appliance": "Refrigerator",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "11:00-13:00"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Rohan Patel",
+    "phone": "+919800000003",
+    "appliance": "Air Conditioner",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "09:00-11:00"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Ananya Gupta",
+    "phone": "+919800000004",
+    "appliance": "Microwave",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "13:00-15:00"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Vikram Singh",
+    "phone": "+919800000005",
+    "appliance": "Washing Machine",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "15:00-17:00"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Meera Joshi",
+    "phone": "+919800000006",
+    "appliance": "Refrigerator",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "09:00-11:00"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Kabir Mehta",
+    "phone": "+919800000007",
+    "appliance": "Air Conditioner",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "11:00-13:00"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Ishita Rao",
+    "phone": "+919800000008",
+    "appliance": "Television",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "13:00-15:00"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Aditya Nair",
+    "phone": "+919800000009",
+    "appliance": "Microwave",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "15:00-17:00"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Sneha Kulkarni",
+    "phone": "+919800000010",
+    "appliance": "Refrigerator",
+    "visit_status": "booked",
+    "scheduled_date": "tomorrow",
+    "preferred_slot": "11:00-13:00"
+  }
+]

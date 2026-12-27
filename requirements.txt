@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langgraph
+langchain-google-genai
+langsmith
+python-dotenv
+pydantic
+psycopg[binary]
+pymongo
+fastapi
+uvicorn
